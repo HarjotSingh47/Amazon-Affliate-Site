@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Top Rated Amazon Products" />
+  <title>Top Amazon Picks</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f5f5f5; }
+    header { background-color: #232f3e; color: white; text-align: center; padding: 20px; }
+    h1 { margin: 0; }
+    .product-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+    .product { background: white; border-radius: 8px; overflow: hidden; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .product img { width: 100%; height: auto; }
+    .product h2 { font-size: 18px; padding: 10px; }
+    .product p { padding: 0 10px; color: #555; font-size: 14px; }
+    .product a { display: block; background-color: #ff9900; color: white; padding: 10px; text-decoration: none; font-weight: bold; margin: 10px; border-radius: 5px; }
+    .product a:hover { background-color: #e68a00; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top Amazon Picks</h1>
+    <p>Handpicked high-rated products just for you</p>
+  </header>
+
+  <main class="product-list">
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/71p9zJcV25L._AC_SL1500_.jpg" alt="Echo Dot">
+      <h2>Echo Dot (5th Gen)</h2>
+      <p>Smart speaker with Alexa – Great sound and smart home control.</p>
+      <a href="https://www.amazon.com/dp/B09B8V1LZ3?tag=YOUR_AFFILIATE_ID" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/81pMPwZxn-L._AC_SL1500_.jpg" alt="AirPods Pro">
+      <h2>Apple AirPods Pro (2nd Gen)</h2>
+      <p>Noise-cancelling wireless earbuds with high-quality sound.</p>
+      <a href="https://www.amazon.com/dp/B0BDHWDR12?tag=YOUR_AFFILIATE_ID" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/71Y9uw7PoqL._AC_SL1500_.jpg" alt="Instant Pot">
+      <h2>Instant Pot Duo 7-in-1</h2>
+      <p>Electric pressure cooker with multiple cooking functions.</p>
+      <a href="https://www.amazon.com/dp/B08PQ2KWHS?tag=YOUR_AFFILIATE_ID" target="_blank">View on Amazon</a>
+    </div>
+  </main>
+</body>
+</html>
